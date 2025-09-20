@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <RootNamespace>BioLogreen.Sdk</RootNamespace>
+    <PackageId>BioLogreen.Sdk</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Atuhurra Solomon</Authors>
+    <Company>BioLogreen</Company>
+    <Description>The official C#/.NET SDK for the BioLogreen Facial Authentication API.</Description>
+    <RepositoryUrl>https://github.com/AtuhurraSolomon/biologreen-csharp-sdk</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="6.0.7" />
+  </ItemGroup>
+
+</Project>
+
